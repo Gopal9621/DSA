@@ -44,6 +44,7 @@
 | [0148-sort-list](https://github.com/Gopal9621/DSA/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Gopal9621/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Gopal9621/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0633-sum-of-square-numbers](https://github.com/Gopal9621/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0647-palindromic-substrings](https://github.com/Gopal9621/DSA/tree/master/0647-palindromic-substrings) |
 ## Greedy
 |  |
@@ -93,6 +94,7 @@
 | [0507-perfect-number](https://github.com/Gopal9621/DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Gopal9621/DSA/tree/master/0509-fibonacci-number) |
 | [0593-valid-square](https://github.com/Gopal9621/DSA/tree/master/0593-valid-square) |
+| [0633-sum-of-square-numbers](https://github.com/Gopal9621/DSA/tree/master/0633-sum-of-square-numbers) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Gopal9621/DSA/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2376-count-special-integers](https://github.com/Gopal9621/DSA/tree/master/2376-count-special-integers) |
 | [2827-number-of-beautiful-integers-in-the-range](https://github.com/Gopal9621/DSA/tree/master/2827-number-of-beautiful-integers-in-the-range) |
@@ -109,6 +111,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Gopal9621/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/Gopal9621/DSA/tree/master/0367-valid-perfect-square) |
 | [0400-nth-digit](https://github.com/Gopal9621/DSA/tree/master/0400-nth-digit) |
+| [0633-sum-of-square-numbers](https://github.com/Gopal9621/DSA/tree/master/0633-sum-of-square-numbers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Gopal9621/DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
 |  |
