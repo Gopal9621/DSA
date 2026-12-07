@@ -27,6 +27,7 @@
 | [0648-replace-words](https://github.com/Gopal9621/DSA/tree/master/0648-replace-words) |
 | [0665-non-decreasing-array](https://github.com/Gopal9621/DSA/tree/master/0665-non-decreasing-array) |
 | [0740-delete-and-earn](https://github.com/Gopal9621/DSA/tree/master/0740-delete-and-earn) |
+| [0812-largest-triangle-area](https://github.com/Gopal9621/DSA/tree/master/0812-largest-triangle-area) |
 | [0896-monotonic-array](https://github.com/Gopal9621/DSA/tree/master/0896-monotonic-array) |
 | [0912-sort-an-array](https://github.com/Gopal9621/DSA/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/Gopal9621/DSA/tree/master/0994-rotting-oranges) |
@@ -97,6 +98,7 @@
 | [0509-fibonacci-number](https://github.com/Gopal9621/DSA/tree/master/0509-fibonacci-number) |
 | [0593-valid-square](https://github.com/Gopal9621/DSA/tree/master/0593-valid-square) |
 | [0633-sum-of-square-numbers](https://github.com/Gopal9621/DSA/tree/master/0633-sum-of-square-numbers) |
+| [0812-largest-triangle-area](https://github.com/Gopal9621/DSA/tree/master/0812-largest-triangle-area) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Gopal9621/DSA/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2376-count-special-integers](https://github.com/Gopal9621/DSA/tree/master/2376-count-special-integers) |
 | [2827-number-of-beautiful-integers-in-the-range](https://github.com/Gopal9621/DSA/tree/master/2827-number-of-beautiful-integers-in-the-range) |
@@ -105,6 +107,7 @@
 | ------- |
 | [0223-rectangle-area](https://github.com/Gopal9621/DSA/tree/master/0223-rectangle-area) |
 | [0593-valid-square](https://github.com/Gopal9621/DSA/tree/master/0593-valid-square) |
+| [0812-largest-triangle-area](https://github.com/Gopal9621/DSA/tree/master/0812-largest-triangle-area) |
 ## Binary Search
 |  |
 | ------- |
@@ -456,4 +459,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Gopal9621/DSA/tree/master/0543-diameter-of-binary-tree) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/Gopal9621/DSA/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
