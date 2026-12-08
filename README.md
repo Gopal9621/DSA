@@ -91,6 +91,7 @@
 | [0279-perfect-squares](https://github.com/Gopal9621/DSA/tree/master/0279-perfect-squares) |
 | [0367-valid-perfect-square](https://github.com/Gopal9621/DSA/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Gopal9621/DSA/tree/master/0371-sum-of-two-integers) |
+| [0372-super-pow](https://github.com/Gopal9621/DSA/tree/master/0372-super-pow) |
 | [0400-nth-digit](https://github.com/Gopal9621/DSA/tree/master/0400-nth-digit) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Gopal9621/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0445-add-two-numbers-ii](https://github.com/Gopal9621/DSA/tree/master/0445-add-two-numbers-ii) |
@@ -228,6 +229,7 @@
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0148-sort-list](https://github.com/Gopal9621/DSA/tree/master/0148-sort-list) |
+| [0372-super-pow](https://github.com/Gopal9621/DSA/tree/master/0372-super-pow) |
 | [0912-sort-an-array](https://github.com/Gopal9621/DSA/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -463,4 +465,12 @@
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/Gopal9621/DSA/tree/master/0812-largest-triangle-area) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Gopal9621/DSA/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Gopal9621/DSA/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
