@@ -74,6 +74,7 @@
 | [0018-4sum](https://github.com/Gopal9621/DSA/tree/master/0018-4sum) |
 | [0148-sort-list](https://github.com/Gopal9621/DSA/tree/master/0148-sort-list) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Gopal9621/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/Gopal9621/DSA/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Gopal9621/DSA/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/Gopal9621/DSA/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/Gopal9621/DSA/tree/master/0912-sort-an-array) |
@@ -124,6 +125,7 @@
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Gopal9621/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0371-sum-of-two-integers](https://github.com/Gopal9621/DSA/tree/master/0371-sum-of-two-integers) |
+| [0389-find-the-difference](https://github.com/Gopal9621/DSA/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Gopal9621/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Tree
 |  |
@@ -181,6 +183,7 @@
 | [0224-basic-calculator](https://github.com/Gopal9621/DSA/tree/master/0224-basic-calculator) |
 | [0257-binary-tree-paths](https://github.com/Gopal9621/DSA/tree/master/0257-binary-tree-paths) |
 | [0336-palindrome-pairs](https://github.com/Gopal9621/DSA/tree/master/0336-palindrome-pairs) |
+| [0389-find-the-difference](https://github.com/Gopal9621/DSA/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Gopal9621/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0647-palindromic-substrings](https://github.com/Gopal9621/DSA/tree/master/0647-palindromic-substrings) |
 | [0648-replace-words](https://github.com/Gopal9621/DSA/tree/master/0648-replace-words) |
@@ -323,6 +326,7 @@
 | [0264-ugly-number-ii](https://github.com/Gopal9621/DSA/tree/master/0264-ugly-number-ii) |
 | [0336-palindrome-pairs](https://github.com/Gopal9621/DSA/tree/master/0336-palindrome-pairs) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Gopal9621/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/Gopal9621/DSA/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Gopal9621/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0648-replace-words](https://github.com/Gopal9621/DSA/tree/master/0648-replace-words) |
 | [0740-delete-and-earn](https://github.com/Gopal9621/DSA/tree/master/0740-delete-and-earn) |
