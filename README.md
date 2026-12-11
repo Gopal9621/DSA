@@ -25,6 +25,7 @@
 | [0518-coin-change-ii](https://github.com/Gopal9621/DSA/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Gopal9621/DSA/tree/master/0542-01-matrix) |
 | [0561-array-partition](https://github.com/Gopal9621/DSA/tree/master/0561-array-partition) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Gopal9621/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0648-replace-words](https://github.com/Gopal9621/DSA/tree/master/0648-replace-words) |
 | [0665-non-decreasing-array](https://github.com/Gopal9621/DSA/tree/master/0665-non-decreasing-array) |
 | [0740-delete-and-earn](https://github.com/Gopal9621/DSA/tree/master/0740-delete-and-earn) |
@@ -78,6 +79,7 @@
 | [0389-find-the-difference](https://github.com/Gopal9621/DSA/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Gopal9621/DSA/tree/master/0414-third-maximum-number) |
 | [0561-array-partition](https://github.com/Gopal9621/DSA/tree/master/0561-array-partition) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Gopal9621/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/Gopal9621/DSA/tree/master/0912-sort-an-array) |
 ## Math
 |  |
@@ -100,6 +102,7 @@
 | [0507-perfect-number](https://github.com/Gopal9621/DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Gopal9621/DSA/tree/master/0509-fibonacci-number) |
 | [0593-valid-square](https://github.com/Gopal9621/DSA/tree/master/0593-valid-square) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Gopal9621/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Gopal9621/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0812-largest-triangle-area](https://github.com/Gopal9621/DSA/tree/master/0812-largest-triangle-area) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Gopal9621/DSA/tree/master/2180-count-integers-with-even-digit-sum) |
