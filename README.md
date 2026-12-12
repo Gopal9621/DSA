@@ -86,6 +86,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/Gopal9621/DSA/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Gopal9621/DSA/tree/master/0062-unique-paths) |
+| [0096-unique-binary-search-trees](https://github.com/Gopal9621/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Gopal9621/DSA/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/Gopal9621/DSA/tree/master/0223-rectangle-area) |
 | [0224-basic-calculator](https://github.com/Gopal9621/DSA/tree/master/0224-basic-calculator) |
@@ -136,6 +137,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/Gopal9621/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Gopal9621/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Gopal9621/DSA/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Gopal9621/DSA/tree/master/0102-binary-tree-level-order-traversal) |
@@ -158,6 +160,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/Gopal9621/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Gopal9621/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Gopal9621/DSA/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Gopal9621/DSA/tree/master/0102-binary-tree-level-order-traversal) |
@@ -212,6 +215,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Gopal9621/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/Gopal9621/DSA/tree/master/0062-unique-paths) |
 | [0091-decode-ways](https://github.com/Gopal9621/DSA/tree/master/0091-decode-ways) |
+| [0096-unique-binary-search-trees](https://github.com/Gopal9621/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0233-number-of-digit-one](https://github.com/Gopal9621/DSA/tree/master/0233-number-of-digit-one) |
 | [0264-ugly-number-ii](https://github.com/Gopal9621/DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Gopal9621/DSA/tree/master/0279-perfect-squares) |
@@ -318,6 +322,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/Gopal9621/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Gopal9621/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Gopal9621/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Gopal9621/DSA/tree/master/0700-search-in-a-binary-search-tree) |
