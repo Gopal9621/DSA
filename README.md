@@ -22,6 +22,7 @@
 | [0414-third-maximum-number](https://github.com/Gopal9621/DSA/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/Gopal9621/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Gopal9621/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0506-relative-ranks](https://github.com/Gopal9621/DSA/tree/master/0506-relative-ranks) |
 | [0518-coin-change-ii](https://github.com/Gopal9621/DSA/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Gopal9621/DSA/tree/master/0542-01-matrix) |
 | [0561-array-partition](https://github.com/Gopal9621/DSA/tree/master/0561-array-partition) |
@@ -79,6 +80,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Gopal9621/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Gopal9621/DSA/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Gopal9621/DSA/tree/master/0414-third-maximum-number) |
+| [0506-relative-ranks](https://github.com/Gopal9621/DSA/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/Gopal9621/DSA/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Gopal9621/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/Gopal9621/DSA/tree/master/0912-sort-an-array) |
@@ -251,6 +253,7 @@
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/Gopal9621/DSA/tree/master/0264-ugly-number-ii) |
+| [0506-relative-ranks](https://github.com/Gopal9621/DSA/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/Gopal9621/DSA/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
