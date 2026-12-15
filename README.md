@@ -108,6 +108,7 @@
 | [0593-valid-square](https://github.com/Gopal9621/DSA/tree/master/0593-valid-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Gopal9621/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/Gopal9621/DSA/tree/master/0633-sum-of-square-numbers) |
+| [0728-self-dividing-numbers](https://github.com/Gopal9621/DSA/tree/master/0728-self-dividing-numbers) |
 | [0812-largest-triangle-area](https://github.com/Gopal9621/DSA/tree/master/0812-largest-triangle-area) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Gopal9621/DSA/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2376-count-special-integers](https://github.com/Gopal9621/DSA/tree/master/2376-count-special-integers) |
