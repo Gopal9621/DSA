@@ -10,6 +10,7 @@
 | [0015-3sum](https://github.com/Gopal9621/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Gopal9621/DSA/tree/master/0018-4sum) |
 | [0039-combination-sum](https://github.com/Gopal9621/DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Gopal9621/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Gopal9621/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Gopal9621/DSA/tree/master/0051-n-queens) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -324,6 +325,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Gopal9621/DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Gopal9621/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Gopal9621/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Gopal9621/DSA/tree/master/0051-n-queens) |
 | [0257-binary-tree-paths](https://github.com/Gopal9621/DSA/tree/master/0257-binary-tree-paths) |
