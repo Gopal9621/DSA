@@ -12,6 +12,7 @@
 | [0039-combination-sum](https://github.com/Gopal9621/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Gopal9621/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Gopal9621/DSA/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/Gopal9621/DSA/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Gopal9621/DSA/tree/master/0051-n-queens) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Gopal9621/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -77,6 +78,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Gopal9621/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Gopal9621/DSA/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/Gopal9621/DSA/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/Gopal9621/DSA/tree/master/0148-sort-list) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Gopal9621/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Gopal9621/DSA/tree/master/0389-find-the-difference) |
@@ -192,6 +194,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Gopal9621/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/Gopal9621/DSA/tree/master/0014-longest-common-prefix) |
 | [0038-count-and-say](https://github.com/Gopal9621/DSA/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/Gopal9621/DSA/tree/master/0049-group-anagrams) |
 | [0091-decode-ways](https://github.com/Gopal9621/DSA/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/Gopal9621/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/Gopal9621/DSA/tree/master/0214-shortest-palindrome) |
@@ -341,6 +344,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Gopal9621/DSA/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Gopal9621/DSA/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0142-linked-list-cycle-ii](https://github.com/Gopal9621/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Gopal9621/DSA/tree/master/0146-lru-cache) |
