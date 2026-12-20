@@ -197,6 +197,7 @@
 | [0014-longest-common-prefix](https://github.com/Gopal9621/DSA/tree/master/0014-longest-common-prefix) |
 | [0038-count-and-say](https://github.com/Gopal9621/DSA/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/Gopal9621/DSA/tree/master/0049-group-anagrams) |
+| [0072-edit-distance](https://github.com/Gopal9621/DSA/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Gopal9621/DSA/tree/master/0091-decode-ways) |
 | [0151-reverse-words-in-a-string](https://github.com/Gopal9621/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/Gopal9621/DSA/tree/master/0214-shortest-palindrome) |
@@ -226,6 +227,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Gopal9621/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0062-unique-paths](https://github.com/Gopal9621/DSA/tree/master/0062-unique-paths) |
+| [0072-edit-distance](https://github.com/Gopal9621/DSA/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Gopal9621/DSA/tree/master/0091-decode-ways) |
 | [0096-unique-binary-search-trees](https://github.com/Gopal9621/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0233-number-of-digit-one](https://github.com/Gopal9621/DSA/tree/master/0233-number-of-digit-one) |
