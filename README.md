@@ -14,6 +14,7 @@
 | [0046-permutations](https://github.com/Gopal9621/DSA/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Gopal9621/DSA/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Gopal9621/DSA/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/Gopal9621/DSA/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Gopal9621/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Gopal9621/DSA/tree/master/0162-find-peak-element) |
@@ -139,6 +140,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Gopal9621/DSA/tree/master/0078-subsets) |
 | [0222-count-complete-tree-nodes](https://github.com/Gopal9621/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0371-sum-of-two-integers](https://github.com/Gopal9621/DSA/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/Gopal9621/DSA/tree/master/0389-find-the-difference) |
@@ -341,6 +343,7 @@
 | [0040-combination-sum-ii](https://github.com/Gopal9621/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Gopal9621/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Gopal9621/DSA/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/Gopal9621/DSA/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/Gopal9621/DSA/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |
