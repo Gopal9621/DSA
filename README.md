@@ -49,6 +49,7 @@
 | [0018-4sum](https://github.com/Gopal9621/DSA/tree/master/0018-4sum) |
 | [0061-rotate-list](https://github.com/Gopal9621/DSA/tree/master/0061-rotate-list) |
 | [0142-linked-list-cycle-ii](https://github.com/Gopal9621/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/Gopal9621/DSA/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/Gopal9621/DSA/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Gopal9621/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Gopal9621/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -73,6 +74,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Gopal9621/DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Gopal9621/DSA/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0142-linked-list-cycle-ii](https://github.com/Gopal9621/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0143-reorder-list](https://github.com/Gopal9621/DSA/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/Gopal9621/DSA/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/Gopal9621/DSA/tree/master/0148-sort-list) |
 | [0328-odd-even-linked-list](https://github.com/Gopal9621/DSA/tree/master/0328-odd-even-linked-list) |
@@ -253,6 +255,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0143-reorder-list](https://github.com/Gopal9621/DSA/tree/master/0143-reorder-list) |
 | [0224-basic-calculator](https://github.com/Gopal9621/DSA/tree/master/0224-basic-calculator) |
 | [0316-remove-duplicate-letters](https://github.com/Gopal9621/DSA/tree/master/0316-remove-duplicate-letters) |
 | [0445-add-two-numbers-ii](https://github.com/Gopal9621/DSA/tree/master/0445-add-two-numbers-ii) |
@@ -384,6 +387,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Gopal9621/DSA/tree/master/0050-powx-n) |
+| [0143-reorder-list](https://github.com/Gopal9621/DSA/tree/master/0143-reorder-list) |
 | [0224-basic-calculator](https://github.com/Gopal9621/DSA/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/Gopal9621/DSA/tree/master/0233-number-of-digit-one) |
 | [0509-fibonacci-number](https://github.com/Gopal9621/DSA/tree/master/0509-fibonacci-number) |
