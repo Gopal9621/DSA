@@ -16,6 +16,7 @@
 | [0051-n-queens](https://github.com/Gopal9621/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Gopal9621/DSA/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0139-word-break](https://github.com/Gopal9621/DSA/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Gopal9621/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Gopal9621/DSA/tree/master/0162-find-peak-element) |
 | [0204-count-primes](https://github.com/Gopal9621/DSA/tree/master/0204-count-primes) |
@@ -206,6 +207,7 @@
 | [0049-group-anagrams](https://github.com/Gopal9621/DSA/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Gopal9621/DSA/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Gopal9621/DSA/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/Gopal9621/DSA/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Gopal9621/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/Gopal9621/DSA/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/Gopal9621/DSA/tree/master/0224-basic-calculator) |
@@ -238,6 +240,7 @@
 | [0072-edit-distance](https://github.com/Gopal9621/DSA/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Gopal9621/DSA/tree/master/0091-decode-ways) |
 | [0096-unique-binary-search-trees](https://github.com/Gopal9621/DSA/tree/master/0096-unique-binary-search-trees) |
+| [0139-word-break](https://github.com/Gopal9621/DSA/tree/master/0139-word-break) |
 | [0233-number-of-digit-one](https://github.com/Gopal9621/DSA/tree/master/0233-number-of-digit-one) |
 | [0264-ugly-number-ii](https://github.com/Gopal9621/DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Gopal9621/DSA/tree/master/0279-perfect-squares) |
@@ -363,6 +366,7 @@
 | [0001-two-sum](https://github.com/Gopal9621/DSA/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Gopal9621/DSA/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Gopal9621/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0139-word-break](https://github.com/Gopal9621/DSA/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/Gopal9621/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Gopal9621/DSA/tree/master/0146-lru-cache) |
 | [0264-ugly-number-ii](https://github.com/Gopal9621/DSA/tree/master/0264-ugly-number-ii) |
@@ -394,6 +398,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/Gopal9621/DSA/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Gopal9621/DSA/tree/master/0509-fibonacci-number) |
 ## Graph Theory
 |  |
@@ -434,6 +439,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Gopal9621/DSA/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Gopal9621/DSA/tree/master/0139-word-break) |
 | [0336-palindrome-pairs](https://github.com/Gopal9621/DSA/tree/master/0336-palindrome-pairs) |
 | [0648-replace-words](https://github.com/Gopal9621/DSA/tree/master/0648-replace-words) |
 ## Manacher
@@ -524,4 +530,8 @@
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Gopal9621/DSA/tree/master/0316-remove-duplicate-letters) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Gopal9621/DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
