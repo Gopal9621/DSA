@@ -108,6 +108,7 @@
 | [0258-add-digits](https://github.com/Gopal9621/DSA/tree/master/0258-add-digits) |
 | [0264-ugly-number-ii](https://github.com/Gopal9621/DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Gopal9621/DSA/tree/master/0279-perfect-squares) |
+| [0343-integer-break](https://github.com/Gopal9621/DSA/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/Gopal9621/DSA/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/Gopal9621/DSA/tree/master/0371-sum-of-two-integers) |
 | [0372-super-pow](https://github.com/Gopal9621/DSA/tree/master/0372-super-pow) |
@@ -247,6 +248,7 @@
 | [0264-ugly-number-ii](https://github.com/Gopal9621/DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/Gopal9621/DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/Gopal9621/DSA/tree/master/0322-coin-change) |
+| [0343-integer-break](https://github.com/Gopal9621/DSA/tree/master/0343-integer-break) |
 | [0416-partition-equal-subset-sum](https://github.com/Gopal9621/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/Gopal9621/DSA/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Gopal9621/DSA/tree/master/0518-coin-change-ii) |
